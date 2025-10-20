@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{%block title%}
+Home
+{% endblock %}
+{% block content %}
+
+   <div style="background-color: rgba(255, 255, 255, 0.9); padding: 40px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); text-align: center; max-width: 400px;">
+       <h1 style="color: #333;">Name is  {{name}}</h1>
+       {% if age > 0 %}
+           <p style="color: #555; font-size: 16px;">Place is {{place}}</p>
+       {% elif age < 0 %}
+           <a href="#" style="display: inline-block; margin-top: 20px; padding: 12px 25px; background-color: #74ebd5; color: #fff; text-decoration: none; border-radius: 25px; transition: 0.3s;">age is {{age}}</a>
+       {% endif %}
+
+
+       {% for n in num %}
+           <h1>{{n}}</h1>
+       {% endfor %}
+   </div>
+{% endblock %}
